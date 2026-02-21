@@ -20,7 +20,8 @@ A beautiful, interactive flower shop website built with HTML, CSS, and JavaScrip
 
 <img width="1892" height="884" alt="image" src="https://github.com/user-attachments/assets/8c61447e-0a12-4df3-8e36-87f1b3b38533" />
 
-<img width="1886" height="899" alt="image" src="https://github.com/user-attachments/assets/307c1615-b8c0-420a-b326-10ff6f4827fe" />
+<img width="1902" height="908" alt="image" src="https://github.com/user-attachments/assets/3d9885f6-9393-4fbe-ae1d-b339d16d7021" />
+
 
 ## ✨ Features
 

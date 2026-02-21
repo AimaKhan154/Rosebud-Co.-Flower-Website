@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Shop | Bloom & Petals</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Flower <span class="pink-text">.</span></a>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#review">Review</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="icons">
+            <a href="#" class="fas fa-heart" id="wishlist-icon"><span class="badge">0</span></a>
+            <a href="#" class="fas fa-shopping-cart" id="cart-icon"><span class="badge">0</span></a>
+            <a href="#" class="fas fa-user" id="user-icon"></a>
+        </div>
+
+        <i class="fas fa-bars" id="menu-bars"></i>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+        <div class="content">
+            <h3>Fresh Flowers</h3>
+            <span class="pink-text">Beautiful & Natural</span>
+            <p>🌸 "Brighten someone's day with a bundle of our fresh, fragrant flowers! Whether it's a rosy reminder of love or a sunny splash of cheer, our blooms are handpicked to make every moment blossom with joy. Let your heart speak in petals and spread a little floral magic wherever you go. Because in a world full of thorns, be the flower!" 🌼</p>
+            <a href="#products" class="btn">Shop now</a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <h1 class="heading"><span class="pink-text">About</span> Us</h1>
+        <div class="row">
+            <div class="video-container">
+                <video src="video.mp4" loop autoplay muted playsinline></video>
+                <div class="video-overlay">
+                    <h3>Handpicked with Love ❤️</h3>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Why Choose Us?</h3>
+                <p>We create more than just flower arrangements—we create memorable experiences 🌷. Our blooms are handpicked daily from trusted growers to ensure the freshest, longest-lasting flowers 💐. We specialize in custom bouquets for any occasion 🎉, offering unique designs tailored to your needs 🌿.</p>
+                <p>With fast and reliable delivery 🚚, including same-day or next-day options, we ensure your flowers arrive fresh and on time ⏰. Our commitment to sustainability 🌱 means we use eco-friendly packaging and prioritize responsible sourcing 🌍.</p>
+                <div class="features-grid">
+                    <div class="feature">
+                        <i class="fas fa-truck"></i>
+                        <span>Free Delivery</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-leaf"></i>
+                        <span>Fresh Flowers</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-headset"></i>
+                        <span>24/7 Support</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Secure Payment</span>
+                    </div>
+                </div>
+                <a href="#" class="btn">Learn more</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products" id="products">
+        <h1 class="heading">Latest <span class="pink-text">Products</span></h1>
+        <div class="product-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="bouquets">Bouquets</button>
+            <button class="filter-btn" data-filter="roses">Roses</button>
+            <button class="filter-btn" data-filter="lilies">Lilies</button>
+            <button class="filter-btn" data-filter="tulips">Tulips</button>
+        </div>
+        <div class="box-container" id="product-container">
+            <!-- Products will be loaded here via JavaScript -->
+        </div>
+    </section>
+
+    <!-- REVIEW SECTION -->
+    <section class="review" id="review">
+        <h1 class="heading">Customer's <span class="pink-text">Review</span></h1>
+        <div class="box-container" id="review-container">
+            <!-- Reviews will be loaded here -->
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <h1 class="heading"><span class="pink-text">Contact</span> Us</h1>
+        <div class="row">
+            <div class="contact-info">
+                <div class="info-box">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Address</h3>
+                        <p>123 Flower Street, Garden City, FC 12345</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h3>Phone</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <p>hello@flowershop.com</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h3>Working Hours</h3>
+                        <p>Mon - Sat: 9:00 AM - 8:00 PM</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="input-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="input-group">
+                    <input type="text" placeholder="Subject">
+                </div>
+                <div class="input-group">
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SECTION -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h3>Subscribe to Our Newsletter</h3>
+            <p>Get 10% off on your first order and updates about new arrivals</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>Flower Shop</h3>
+                <p>Bringing nature's beauty to your doorstep since 2010. We deliver happiness in every petal.</p>
+            </div>
+            <div class="box">
+                <h3>Quick Links</h3>
+                <a href="#home"><i class="fas fa-angle-right"></i> Home</a>
+                <a href="#about"><i class="fas fa-angle-right"></i> About</a>
+                <a href="#products"><i class="fas fa-angle-right"></i> Products</a>
+                <a href="#review"><i class="fas fa-angle-right"></i> Review</a>
+                <a href="#contact"><i class="fas fa-angle-right"></i> Contact</a>
+            </div>
+            <div class="box">
+                <h3>Categories</h3>
+                <a href="#"><i class="fas fa-angle-right"></i> Wedding Flowers</a>
+                <a href="#"><i class="fas fa-angle-right"></i> Birthday Bouquets</a>
+                <a href="#"><i class="fas fa-angle-right"></i> Anniversary</a>
+                <a href="#"><i class="fas fa-angle-right"></i> Sympathy Flowers</a>
+                <a href="#"><i class="fas fa-angle-right"></i> Corporate Gifts</a>
+            </div>
+            <div class="box">
+                <h3>Download App</h3>
+                <div class="app-links">
+                    <a href="#"><img src="https://via.placeholder.com/150x50/000000/ffffff?text=App+Store" alt="App Store"></a>
+                    <a href="#"><img src="https://via.placeholder.com/150x50/000000/ffffff?text=Google+Play" alt="Google Play"></a>
+                </div>
+            </div>
+        </div>
+        <div class="credit">Created with <i class="fas fa-heart pink-text"></i> by <span>Flower Shop</span> | All rights reserved © 2025</div>
+    </footer>
+
+    <!-- SHOPPING CART MODAL -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h3>Shopping Cart</h3>
+                <span class="close-cart"><i class="fas fa-times"></i></span>
+            </div>
+            <div class="cart-modal-body" id="cartItems">
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="cart-modal-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span class="total-amount">$0.00</span>
+                </div>
+                <button class="btn checkout-btn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- NOTIFICATION TOAST -->
+    <div class="toast-notification" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span>Item added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
